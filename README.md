@@ -13,7 +13,7 @@ Final-year **Electronics, Robotics & Mechatronics Engineering** student at the *
 
 ### Currently Building
 
-* **Bachelor's Thesis — Contextual Robot Navigation (MAPIR Research Group, UMA)**
+* **Bachelor's Thesis — Contextual Robot Navigation (UMA)**
   Designing and integrating a contextual navigation architecture on the real **Sancho** mobile robot, combining deterministic task orchestration (`ROS 2 Jazzy`, `Nav2`, `BehaviorTree.CPP v4`, `Groot2`) with semantic perception (`YOLO`, `LVLMs`) and `Gazebo Harmonic` validation.
 * **Autonomous Differential Mobile Robot (`ESP32` · `FreeRTOS` · `micro-ROS`)**
   Modular firmware and ROS 2 autonomy stack: dual 100 Hz discrete C++ PID velocity loops (`Core 1`, `vTaskDelayUntil`, 4× Hall encoders 900 CPR, validated vs. MATLAB/Simulink), non-blocking 3-sonar safety layer (`Core 0`), `ArduinoOTA` with safe motor shutdown, *Follow the Carrot* navigation (ESP32 C++ & ROS 2 Python, 7,500+ ASan/UBSan test assertions), and an offline tablet web control station (HTTP/SSE).
