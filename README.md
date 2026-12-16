@@ -15,8 +15,6 @@ Final-year **Electronics, Robotics & Mechatronics Engineering** student at the *
 
 * **Bachelor's Thesis — Contextual Robot Navigation (UMA)**
   Designing and integrating a contextual navigation architecture on the real **Sancho** mobile robot, combining deterministic task orchestration (`ROS 2 Jazzy`, `Nav2`, `BehaviorTree.CPP v4`, `Groot2`) with semantic perception (`YOLO`, `LVLMs`) and `Gazebo Harmonic` validation.
-* **Autonomous Differential Mobile Robot (`ESP32` · `FreeRTOS` · `micro-ROS`)**
-  Modular firmware and ROS 2 autonomy stack: dual 100 Hz discrete C++ PID velocity loops (`Core 1`, `vTaskDelayUntil`, 4× Hall encoders 900 CPR, validated vs. MATLAB/Simulink), non-blocking 3-sonar safety layer (`Core 0`), `ArduinoOTA` with safe motor shutdown, *Follow the Carrot* navigation (ESP32 C++ & ROS 2 Python, 7,500+ ASan/UBSan test assertions), and an offline tablet web control station (HTTP/SSE).
 
 ---
 
@@ -24,6 +22,7 @@ Final-year **Electronics, Robotics & Mechatronics Engineering** student at the *
 
 | Repository | Focus | Stack |
 | :--- | :--- | :--- |
+| [**robot-diferencial-esp32-microros**](https://github.com/chema282/robot-diferencial-esp32-microros) | Autonomous differential mobile robot on real hardware: 100 Hz dual PID velocity control, 3-sonar safety layer, *Follow the Carrot* navigation (ESP32 & ROS 2 Jazzy), Wi-Fi OTA updates, and an offline web station (joystick, Teach & Repeat, return-to-home, live 2D mapping) | `ESP32` · `FreeRTOS` · `micro-ROS` · `ROS 2` |
 | [**freno-emergencia-feedback-ros2**](https://github.com/chema282/freno-emergencia-feedback-ros2) | Safety supervisor for TurtleBot3: frontal LiDAR cone filtering, `/cmd_vel` override with scan watchdog, and PS4 USB haptic hysteresis | `ROS 2 Jazzy` · `C++` · `Gazebo` |
 | [**study-skills**](https://github.com/chema282/study-skills) | Open-source `SKILL.md` workflow suite for context engineering, `TODO(human)` co-coding, `git diff` audits, and technical defense drills | `Agent Skills` · `Obsidian` · `MIT` |
 | [**Pomodoro-IoT-ESP32**](https://github.com/chema282/Pomodoro-IoT-ESP32) | Physical IoT Pomodoro device with TFT touch interface and Wi-Fi cloud session logging | `ESP32` · `C` · `LVGL` |
